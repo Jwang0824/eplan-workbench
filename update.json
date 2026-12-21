@@ -1,0 +1,27 @@
+{
+  "payload": {
+    "schema": 1,
+    "product": "eplan-workbench",
+    "version": "1.10.0",
+    "publishedAt": "2026-12-21",
+    "notes": [
+      "新增「在线检查更新与一键自动升级」（桌面版，基于 GitHub Releases）：启动后自动检查一次，也可在「⚙ 设置 → 关于 → 软件更新」手动检查。",
+      "更新清单 update.json 带 ECDSA P-256 数字签名，程序内置公钥验签；安装包下载后核对 SHA-256 与文件大小，全部通过才允许安装。",
+      "点「下载并安装更新」显示实时进度（可取消），下载校验完成后点「立即重启并更新」，软件自动关闭、替换程序并重新启动，启动后提示更新成功。",
+      "只替换程序本身：项目、自动备份、设置、自定义器件库、自定义引脚与授权文件全部保留；离线或 GitHub 访问不畅时不影响正常使用。",
+      "「设置」新增「启动后自动检查更新」开关；网页版「关于」页显示发布页链接。",
+      "同步包含 v1.9.0 全部功能：导轨 / 线槽拖动改长短与 Ctrl+C/V 复制粘贴、松下 PLC / 触摸屏 / 变频器 / 传感器 20 个型号、自定义器件自定义引脚、EPLAN 官网宏下载链接、柜外设备现场线长度自定义。"
+    ],
+    "page": "https://github.com/Jwang0824/eplan-workbench/releases/tag/v1.10.0",
+    "exe": {
+      "name": "EPLAN工作台.exe",
+      "urls": [
+        "https://github.com/Jwang0824/eplan-workbench/releases/download/v1.10.0/EPLAN-Workbench.exe",
+        "https://api.github.com/repos/Jwang0824/eplan-workbench/releases/assets/914321291"
+      ],
+      "size": 49845197,
+      "sha256": "f0e8999d40420c014318f3d80bb5ab4dee591d402ae3d752464b9d293eb35e14"
+    }
+  },
+  "sig": "frzfDSWctPN7_nqL10yT7HBijNYXZM42HEn1GGaWmSzFO1IKProYi-_kAsbuz3Oa6xne53jDaAzmn0N7KZnHzg"
+}
