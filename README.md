@@ -3,21 +3,29 @@
 > 柜内布局 · 导轨线槽 · 接线 · 电气原理图 · 通电仿真 · 三维预览 · 生成 EPLAN 原生工程（.elk）
 > 作者：Julian · wangjunlin0824@163.com · Copyright © 2026 Julian. All rights reserved.
 
-**本仓库只发布打包好的软件成品与更新清单（GitHub Releases），不存放源代码。**
+**本仓库只发布打包好的软件成品与更新清单（GitHub Releases + 根目录 update.json），不存放源代码。**
 
 ## 下载最新版本
 
 | 文件 | 说明 |
 | --- | --- |
-| `EPLAN工作台.exe` | 桌面软件版单文件（Windows 10/11 x64，已内置 .NET 与页面；首次使用请搭配下方便携版压缩包里的 `WebView2Runtime` 文件夹，或系统已安装 WebView2 Runtime） |
-| `EPLAN工作台_v1.10.0便携版.zip` | 便携版压缩包（exe + 内置 WebView2 运行时 + 使用说明），发给新用户用这个；**不含 license.dat** |
-| `update.json` | 在线更新清单（ECDSA P-256 签名，程序自动读取，无需手动下载） |
+| `EPLAN-Workbench.exe` | 桌面软件版单文件（Windows 10/11 x64，已内置 .NET 与页面；下载后改名为 `EPLAN工作台.exe`，放进程序目录即可；首次使用请搭配下方便携版压缩包里的 `WebView2Runtime` 文件夹，或系统已安装 WebView2 Runtime） |
+| `EPLAN-Workbench_v1.10.0_portable.zip` | 便携版压缩包（解压得到 `EPLAN工作台_v1.10.0` 文件夹：exe + 内置 WebView2 运行时 + 使用说明 + 升级说明），发给新用户用这个；**不含 license.dat** |
+| `update.json` | 在线更新清单（ECDSA P-256 签名；软件自动读取，无需手动下载） |
 
 ## 从 v1.8.0 / v1.9.0 升级
 
 - **v1.10.0 起**：打开软件 →「⚙ 设置 → 关于 → 软件更新」点「检查更新」→「下载并安装更新」→「立即重启并更新」，程序自动替换并重启，项目、设置、自定义器件库与授权全部保留。
 - **v1.8.0 / v1.9.0 手动升级**：关闭旧软件 → 把旧文件夹里的 `license.dat` 备份出来 → 解压新版便携版 zip 到新文件夹 → 把 `license.dat` 复制到新 `EPLAN工作台.exe` 同级 → 双击新版 exe。授权绑定机器码，同一台电脑继续有效，无需重新申请。
 - 自动更新只替换程序 exe；`WebView2Runtime` 文件夹、`license.dat` 不会被改动。
+
+## 更新源（程序内置，自动依次尝试）
+
+1. `https://raw.githubusercontent.com/Jwang0824/eplan-workbench/main/update.json`
+2. `https://github.com/Jwang0824/eplan-workbench/releases/latest/download/update.json`
+3. `https://api.github.com/repos/Jwang0824/eplan-workbench/releases/latest` → 资产 `update.json`
+
+安装包下载地址也有两个（GitHub 直链 + API 资产地址），清单带 ECDSA P-256 签名，安装包下载后核对 SHA-256，全部通过才允许安装。
 
 ## 当前版本更新说明
 
@@ -30,7 +38,7 @@
 
 ## 历史版本
 
-见本仓库 [Releases](../../releases) 页面（每个版本都附带签名过的 `update.json` 与 `EPLAN工作台.exe`）。
+见本仓库 [Releases](../../releases) 页面（每个版本都附带签名过的 `update.json` 与 `EPLAN-Workbench.exe`）。
 
 ## 授权
 
