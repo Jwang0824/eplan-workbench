@@ -2,26 +2,24 @@
   "payload": {
     "schema": 1,
     "product": "eplan-workbench",
-    "version": "1.12.0",
-    "publishedAt": "2026-12-24",
+    "version": "1.13.0",
+    "publishedAt": "2026-12-25",
     "notes": [
-      "新增「梯形图」视图（西门子 S7 I/Q 风格）：由电气图纸的触点 / 线圈接线自动转换——串联合并 = 与、并联合并 = 或、常闭取反；自动识别自锁（输出自身常开辅助触点并接启动条件）、互锁（对方常闭辅助触点串入本回路）、按钮 / 热继 / 传感器 → DI、线圈 → DO、时间继电器 → TON 定时器。样例一次生成 3 个梯级（正转自锁互锁 / 反转自锁互锁 / KT1 延时投入）。",
-      "新增「三相电机正反转（电气图 → 梯形图转换）」样例：12 个器件 / 25 根导线 24VDC 控制回路（SB0 停止常闭、SB1/SB2 启动常开、FR1 热继常闭、KM1/KM2 正反转接触器带辅助触点、KT1 时间继电器、KM3 延时接触器、HL1/HL2 指示灯）；顶部「载入样例」可在旧 S7-1500 控制柜样例与它之间选择。",
-      "梯形图图页（A3）：梯级触点 / 并联合并分支 / 线圈 / TON 框 + 逻辑式与输出标注 + 图例；第二页「I/O 地址表与改造接线」+ 转换规则 + 待确认清单；左侧竖排目录点梯级跳转、缩放 / 适合宽度 / 导出 SVG，导出的 EPLAN 工程自动追加梯形图图页。",
-      "输出两种格式：① 图纸（梯形图 SVG 可打印 / EPLAN 工程图页）；② 程序文本（西门子 S7 SCL .scl，TIA Portal 外部源参考；PLC I/O 表 CSV，含 DI / DO / TON 与改造接线建议）。「映射与整定」可手工改 I/Q 地址与定时器 PT（校验格式 / 重复，保存在项目里随项目文件走）。",
-      "接触器库补齐辅助触点：所有接触器新增 13–14 常开、21–22 常闭引脚与引脚说明（自锁 / 互锁用）。",
-      "转换电平约定：外部输入触点按 PLC 实际电平（1 = 现场触点导通），常闭按钮 / 热继保持常闭接入 DI（常态 1）、程序中按常开触点直接使用 %I；桥式 / 环形网络按简单路径近似并列入待确认，不静默猜测。"
+      "品牌与合规：产品更名为「麟匠电气设计工作台」（简称麟匠工作台，英文 LinCraft），程序文件为 麟匠工作台.exe / 麟匠工作台.html；界面标题、图纸标题栏、导出文件名、发布页与使用说明同步更新。",
+      "关于页 / 设置→关于 / 器件库页脚 / 安装包说明新增免责声明：本软件为独立第三方工具，与 EPLAN GmbH & Co. KG 无任何关联，未获其认可或赞助；EPLAN、EPLAN Electric P8 是 EPLAN GmbH & Co. KG 的注册商标；工程导出兼容仅在用户自行合法安装并授权 EPLAN 的环境下提供；用户导入的第三方宏与器件数据权利归原厂商。",
+      "数据与升级完全兼容：项目文件、授权（EW1. 授权码 / license.dat）、设置、备份、自定义器件库、本地数据目录与在线更新源 URL 均不变，老用户可一键升级或手动覆盖。",
+      "新用户下载 麟匠工作台_v1.13.0 便携版压缩包（解压即用，不含 license.dat）；已有用户推荐在软件内「设置 → 关于 → 软件更新」一键升级。"
     ],
-    "page": "https://github.com/Jwang0824/eplan-workbench/releases/tag/v1.12.0",
+    "page": "https://github.com/Jwang0824/eplan-workbench/releases/tag/v1.13.0",
     "exe": {
-      "name": "EPLAN工作台.exe",
+      "name": "麟匠工作台.exe",
       "urls": [
-        "https://github.com/Jwang0824/eplan-workbench/releases/download/v1.12.0/EPLAN-Workbench.exe",
-        "https://api.github.com/repos/Jwang0824/eplan-workbench/releases/assets/937377058"
+        "https://github.com/Jwang0824/eplan-workbench/releases/download/v1.13.0/LinCraft-Workbench.exe",
+        "https://api.github.com/repos/Jwang0824/eplan-workbench/releases/assets/937559703"
       ],
-      "size": 49892689,
-      "sha256": "45004e11ce4f71809484f5ded3b02d0106b7a50841e8b7ae08dce5bf356d6624"
+      "size": 49893769,
+      "sha256": "f921cef34d1becfccaf2641c244666efcac4c8503a4d3e46695a4b578835e62f"
     }
   },
-  "sig": "JoWN8dUEYgthWGoxMAnbqKIYGF6f3tqjYjOzY3J4Ywmkk-80KHB0akEB4WgT_YQBvQdmYDwAfcpU1aI91FEluw"
+  "sig": "9IiUI_0rM56vAesLl5NbHkCvvDhaieuJ0kYgcpgXpc0GhTAstkNcGgAEDMcvmVc6CfEeXWGWzlnRq0fXXxHnBQ"
 }
